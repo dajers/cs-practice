@@ -20,7 +20,7 @@ print("unknown_table =\n", unknown_table)
 print("identity =\n", identity)
 
 
-print("Задание 2")
+print("\nЗадание 2")
 print("Третий элемент:        ", hours[2])
 print("Последний элемент:     ", hours[-1])
 print("Элементы 2–5:          ", hours[2:6])
@@ -28,7 +28,7 @@ print("Каждый второй:         ", hours[::2])
 print("В обратном порядке:    ", hours[::-1])
 
 
-print("Задание 3")
+print("\nЗадание 3")
 temperatures = np.array([
     [12, 14, 13, 15],
     [11, 13, 16, 17],
@@ -47,7 +47,7 @@ print("Форма центрального фрагмента:", central.shape)
 
 
 matrix = np.arange(1, 26).reshape(5, 5)
-print("Задание 4")
+print("\nЗадание 4")
 print("matrix =\n", matrix)
 firstThree = matrix[:3]
 print("\nПервые три строки:\n", firstThree, "\nshape =", firstThree.shape)
@@ -81,7 +81,7 @@ print("\nchanged_matrix =\n", changed_matrix)
 print("matrix (исходная) =\n", matrix)
 
 
-print("\n=== Задание 6 ===")
+print("\nЗадание 6")
 numbers = np.arange(12)
 table = numbers.reshape(3, 4)
 transposed = table.T
