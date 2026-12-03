@@ -2,7 +2,7 @@ import numpy as np
 
 
 def make_hours():
-    return np.array([0, 3, 6, 9, 12, 15, 18, 21])
+    return np.array([0, 3, 6, 9, 12, 15, 18, 21]).tolist()
 
 
 def vector_report(values):
